@@ -1,0 +1,5 @@
+{
+  "name": "VelozPro",
+  "description": "A professional delivery marketplace application with real-time tracking and a pre-paid wallet system for drivers.",
+  "requestFramePermissions": ["geolocation"]
+}
